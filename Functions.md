@@ -1,47 +1,47 @@
-Vec:Vec_New(capacity = VEC_DEFAULT_CAPACITY, bool:ordered = false, sizeIncrease = VEC_DEFAULT_INCREASE)
+Vec:Vec_New
 
-Vec:Vec_NewFromArray(const arr[], arrSize, capacity = VEC_DEFAULT_CAPACITY, bool:ordered = false, sizeIncrease = VEC_DEFAULT_INCREASE)
+Vec:Vec_NewFromArray
 
-Vec_GetLength(Vec:vec)
+Vec_GetLength
 
-Vec_GetCapacity(Vec:vec)
+Vec_GetCapacity
 
-bool:Vec_IsOrdered(Vec:vec)
+bool:Vec_IsOrdered
 
-bool:Vec_ToggleOrdered(Vec:vec, bool:toggle)
+bool:Vec_ToggleOrdered
 
-Vec_Resize(Vec:vec, newSize)
+Vec_Resize
 
-Vec_Append(Vec:vec, value)
+Vec_Append
 
-Vec_AppendFloat(Vec:vec, Float:value)
+Vec_AppendFloat
 
-Vec_AppendVec(Vec:vec, Vec:value)
+Vec_AppendVec
 
-Vec:AppendBool(Vec:vec, bool:value)
+Vec:AppendBool
 
-Vec_AppendArray(Vec:vec, const arr[], arrSize = sizeof arr)
+Vec_AppendArray
 
-Vec_AppendString(Vec:vec, const str[], arrSize = sizeof str)
+Vec_AppendString
 
-Vec_GetValue(Vec:vec, index)
+Vec_GetValue
 
-bool:Vec_GetValueBool(Vec:vec, index)
+bool:Vec_GetValueBool
 
-Vec:Vec_GetValueVec(Vec:vec, index)
+Vec:Vec_GetValueVec
 
-bool:Vec_GetValueFloat(Vec:vec, index)
+bool:Vec_GetValueFloat
 
-Vec_SetValue(Vec:vec, index, value)
+Vec_SetValue
 
-Vec_SetValueFloat(Vec:vec, index, Float:value)
+Vec_SetValueFloat
 
-Vec_SetValueVec(Vec:vec, index, Vec:value)
+Vec_SetValueVec
 
-Vec_SetValueBool(Vec:vec, index, bool:value)
+Vec_SetValueBool
 
-Vec_Remove(Vec:vec, index)
+Vec_Remove
 
-Vec_ChangeString(Vec:vec, const str[], len = -1)
+Vec_ChangeString
 
-Vec_Delete(Vec:vec)
+Vec_Delete
