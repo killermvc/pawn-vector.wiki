@@ -6,6 +6,9 @@ Creates a new Vector.
 * `capacity`: Size of the underlying vector.
 * `ordered`: Whether the vector should remain ordered when removing a value.
 * `sizeIncrease`: How many cells the underlying array will grow if it gets full.
+## Returns
+* The vector if it was able to allocate memory for the vector.
+* `INVALID_VECTOR_ID` if was unable to allocate memory for the vector.
 
 ## Notes
 
