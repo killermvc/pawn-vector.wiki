@@ -1,14 +1,14 @@
-Vec:Vec_New
+Vec_New
 
-Vec:Vec_NewFromArray
+Vec_NewFromArray
 
 Vec_GetLength
 
 Vec_GetCapacity
 
-bool:Vec_IsOrdered
+Vec_IsOrdered
 
-bool:Vec_ToggleOrdered
+Vec_ToggleOrdered
 
 Vec_Resize
 
@@ -18,7 +18,7 @@ Vec_AppendFloat
 
 Vec_AppendVec
 
-Vec:AppendBool
+AppendBool
 
 Vec_AppendArray
 
@@ -26,11 +26,11 @@ Vec_AppendString
 
 Vec_GetValue
 
-bool:Vec_GetValueBool
+Vec_GetValueBool
 
-Vec:Vec_GetValueVec
+Vec_GetValueVec
 
-bool:Vec_GetValueFloat
+Vec_GetValueFloat
 
 Vec_SetValue
 
