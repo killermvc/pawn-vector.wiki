@@ -1,4 +1,4 @@
-#* [Functions](https://github.com/killermvc/pawn-vector/wiki/Functions)
+# Functions
 
 * [Vec_New](https://github.com/killermvc/pawn-vector/wiki/Vec_New)
 
