@@ -1,4 +1,4 @@
-Vec_GetLength(Vec:vec)
+`Vec_GetLength(Vec:vec)`
 
 Gets the length of a vector.
 ## Parameters
