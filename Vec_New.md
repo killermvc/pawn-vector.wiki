@@ -12,4 +12,4 @@ Creates a new Vector.
 
 ## Notes
 
-* Due to the way y_malloc works the vector's size won't be exactly capacity, but it will at least capacity.
+* Due to the way y_malloc works the vector's size won't be exactly `capacity`, but will never be lower.
