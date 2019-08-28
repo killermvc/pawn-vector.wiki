@@ -1,4 +1,4 @@
-bool:Vec_IsOrdered(Vec:vec)
+`bool:Vec_IsOrdered(Vec:vec)`
 
 Gets if a vector is ordered or not.
 ## Parameters
