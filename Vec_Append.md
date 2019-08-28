@@ -1,4 +1,4 @@
-Vec_Append(Vec:vec, value)
+`Vec_Append(Vec:vec, value)`
 
 Appends a value to the end of the vector.
 
