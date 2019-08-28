@@ -1,6 +1,6 @@
 bool:Vec_IsOrdered(Vec:vec)
 
-Gets the length of a vector.
+Gets if a vector is ordered or not.
 ## Parameters
 * `Vec:vec` The vector to get if it's ordered.
 ## Returns
