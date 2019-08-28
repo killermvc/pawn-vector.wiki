@@ -1,5 +1,7 @@
 `Vec:Vec_NewFromArray(const arr[], arrSize, capacity = VEC_DEFAULT_CAPACITY, bool:ordered = false, sizeIncrease = VEC_DEFAULT_INCREASE)`
 
+Creates a new vector and initializes it with the data of an array.
+
 ## Parameters
 * `const arr[]`:The array to initialize the vector with.
 * `arrSize`: The length of `arr`.
