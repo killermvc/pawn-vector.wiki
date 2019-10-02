@@ -1,13 +1,20 @@
-`Vec_Remove(Vec:vec, index)`
+# title
 
-Removes the element in the specified index from a vector.
+`Vec_Remove(Vec:vec, value, &index = 0)`
+
+Removes the first ocurrence of value.
 
 ## Parameters
-* `Vec:vec` The vector to remove the element from.
-* `index` The index to remove the element from.
-## Returns 
-* `VEC_INVALID` if the vector is invalid.
+
+* `Vec:vec` the vector to remove from.
+* `value` the value to remove.
+* `&index = 0` the index of the first ocurrence of the value.
+
+## Returns
+
+* `VEC_INVALID` if the vec is invalid.
+* `VEC_NOP` if the vector is read-only.
+* `VEC_NOT_FOUND` if the value wasn't found.
 * `VEC_OK` if success.
+
 ## Notes
-* if vector isn't ordered last element swaps with the removed element.
-* if vector is ordered all elements after the removed element are moved one cell to the left.

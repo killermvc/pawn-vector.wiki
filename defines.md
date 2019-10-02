@@ -1,3 +1,5 @@
+# defines
+
 * `#define VEC_DEFAULT_CAPACITY    (50)`
   * Size (in cells) of the underlying array when creating a vector
 * `#define VEC_DEFAULT_INCREASE    (5)`
