@@ -17,3 +17,5 @@ Finds the last ocurrence of a value in the vector.
 * `VEC_NOT_FOUND` If the value wasn't found.
 
 ## Notes
+
+* This functions performs a linear search.
