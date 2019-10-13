@@ -30,3 +30,4 @@
 * [Vec_RemoveLast](https://github.com/killermvc/pawn-vector/wiki/Vec_RemoveLast)
 * [Vec_ToggleFixed](https://github.com/killermvc/pawn-vector/wiki/Vec_ToggleFixed)
 * [Vec_ToggleReadOnly](https://github.com/killermvc/pawn-vector/wiki/Vec_ToggleReadOnly)
+* [Vec_FindLast](https://github.com/killermvc/pawn-vector/wiki/Vec_FindLast)
